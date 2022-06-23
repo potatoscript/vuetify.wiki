@@ -1,6 +1,7 @@
 # Vuetify.js Cheat Sheets:
 | Title    | Remark/code  |
 | -------------| -----|
+| Install Prettier| it will help to rearrange your code|
 | Background Color| `class="red lighten-5 white--text"` this will give you red background with white font |
 | Font Color| `class="white--text--darken-4"` |
 | Font Size| `class="display-4"` this is the largest font size that we could have|
